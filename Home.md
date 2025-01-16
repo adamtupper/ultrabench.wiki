@@ -6,15 +6,11 @@ This benchmark was published alongside the article [Revisiting Data Augmentation
   <img src="https://github.com/adamtupper/ultrabench/blob/main/figures/body_regions.svg" alt="Regions of the body covered by UltraBench"/>
 </p>
 
-## Motivation
+# Motivation
 
 A common limitation of studies on ultrasound image analysis using machine learning is a lack of evaluations across multiple domains. However, this is made difficult by a lack of ultrasound image analysis tasks in existing medical image analysis benchmarks, such as [MedMNIST](https://www.nature.com/articles/s41597-022-01721-8), [MedSegBench](https://www.nature.com/articles/s41597-024-04159-2) and the [Medical Segmentation Decathlon](https://www.nature.com/articles/s41467-022-30695-9). To address this issue, we created UltraBench. Our aim is to make it easier for researchers by standardizing the preprocessing of many publicly available ultrasound datasets and providing tools (e.g., dataset implementations for common deep learning frameworks) that (a) reduce the effort required to use them and (b) make it easier for researchers to compare results between papers.
 
-## Getting Started
-
-To get started using UltraBench, checkout the [Getting Started](https://github.com/adamtupper/ultrabench/wiki) guide on the right.
-
-## Datasets & Tasks
+# Datasets & Tasks
 
 The following table contains the list of supported datasets and tasks. Click on the links to checkout the appropriate sections of the documentation or on the article/repository links to visit the original publications. We do not have the rights to republish the datasets, but you will find download links on the documentation page for each dataset on the right.
 
@@ -33,7 +29,7 @@ The following table contains the list of supported datasets and tasks. Click on 
 | PSFHS (article)                                           | Fetus        |                                  | Fetal head and pubic symphysis segmentation |
 | Stanford Thyroid (repository)                             | Thyroid      |                                  | Thyroid nodule segmentation                 |
 
-## Contributing
+# Contributing
 
 We would love for this benchmark to grow and flourish into a resource that anyone with an interest in machine learning for ultrasound analysis can pick up and use quickly and easily. Any help addressing bugs, contributing new datasets or tasks, or any other improvements are welcome and appreiciated! I only ask that you respect the community guidelines laid out in the `CODE_OF_CONDUCT.md`. For more information on how to contribute, checkout out the [Documentation](https://github.com/adamtupper/ultrabench/wiki).
 
@@ -45,11 +41,11 @@ nbstripout --install
 pre-commit install
 ```
 
-## Questions
+# Questions
 
 If you have any questions, please open an issue or contact us via email.
 
-## How to Cite UltraBench
+# How to Cite UltraBench
 
 If you use UltraBench in your research, please cite our article [Revisiting Data Augmentation for Ultrasound Images]() and the articles for each of the datasets. This ensures that the work of the authors of the original datasets is properly acknowledged, helps more people find the benchmark and encourages us to continue maintaining and improving it!
 
