@@ -31,7 +31,7 @@ The following table contains the list of supported datasets and tasks. Click on 
 
 # Contributing
 
-We would love for this benchmark to grow and flourish into a resource that anyone with an interest in machine learning for ultrasound analysis can pick up and use quickly and easily. Any help addressing bugs, contributing new datasets or tasks, or any other improvements are welcome and appreiciated! I only ask that you respect the community guidelines laid out in the `CODE_OF_CONDUCT.md`. For more information on how to contribute, checkout out the [Documentation](https://github.com/adamtupper/ultrabench/wiki).
+We would love for this benchmark to grow and flourish into a resource that anyone with an interest in machine learning for ultrasound analysis can pick up and use quickly and easily. Any help addressing bugs, contributing new datasets or tasks, or any other improvements are welcome and appreiciated! I only ask that you respect the community guidelines laid out in the [[Contributor Covenant Code of Conduct]].
 
 To ensure that your code meets the style guidelines etc., make sure you install the optional development dependencies:
 
