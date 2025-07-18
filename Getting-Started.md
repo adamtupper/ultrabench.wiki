@@ -1,6 +1,6 @@
 # Installing UltraBench
 
-UltraBench can be installed from [PyPI](https://pypi.org/project/usaugment/) by running:
+UltraBench can be installed from [PyPI](https://pypi.org/project/ultrabench/) by running:
 
 ```bash
 pip install usaugment
