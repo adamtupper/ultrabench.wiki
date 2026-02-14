@@ -31,12 +31,14 @@ The following table contains the list of supported datasets and tasks. Click on 
 
 # Contributing
 
-We would love for this benchmark to grow and flourish into a resource that anyone with an interest in machine learning for ultrasound analysis can pick up and use quickly and easily. Any help addressing bugs, contributing new datasets or tasks, or any other improvements are welcome and appreiciated! I only ask that you respect the community guidelines laid out in the [[Contributor Covenant Code of Conduct]].
+We would love for this benchmark to grow and flourish into a resource that anyone with an interest in machine learning for ultrasound analysis can pick up and use quickly and easily. Any help addressing bugs, contributing new datasets or tasks, or any other improvements are welcome and appreciated! I only ask that you respect the community guidelines laid out in the [[Contributor Covenant Code of Conduct]].
 
-To ensure that your code meets the style guidelines etc., make sure you install the optional development dependencies:
+UltraBench is built using [uv](https://docs.astral.sh/uv/). For the best experience, you can use the development container configuration (see [DEVCONTAINER.md](../../blob/main/.devcontainer/DEVCONTAINER.md)) to setup an isolated development environment with uv and all the necessary dependencies already installed. Otherwise, you can [install uv](https://docs.astral.sh/uv/getting-started/installation/) and then following the commands below. To ensure that your code meets the style guidelines etc., this also installs and initializes the optional development dependencies.
 
 ```bash
-pip install '.[dev]'
+uv sync
+uv sync --group examples  # Install the dependencies for the examples, if required
+source .venv/bin/activate
 nbstripout --install
 pre-commit install
 ```
